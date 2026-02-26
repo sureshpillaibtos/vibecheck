@@ -185,7 +185,7 @@ class TravelBudgetr {
         this.saveToLocalStorage();
         
         // Show welcome message
-        this.showToast('Welcome to TravelBudgetr! Start adding your expenses.');
+        this.showToast('Welcome to VibeCheck! Start adding your expenses.');
     }
     
     initializeMainEventListeners() {
@@ -555,3 +555,4 @@ class TravelBudgetr {
 // Initialize the app
 
 const app = new TravelBudgetr(); 
+
